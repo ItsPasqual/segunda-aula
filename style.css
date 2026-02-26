@@ -1,0 +1,29 @@
+
+.box{
+    width: 300px;
+    height: 150px;
+    padding: 20px;
+    border: 5px solid rgb(0, 255, 76);
+    margin: 20px auto;
+    background-color: rgb(99, 6, 248);
+    text-align: center;
+    flex-grow: unset;
+    border-top-left-radius: 0%;
+    font-style: oblique;
+     
+} 
+
+p{
+color: #07fcbf;
+text-align: right;
+text-decoration: underline;
+line-height: 1.6;
+font-family: 'Roboto'; 
+font-size: 16px;
+}
+
+h1{
+font-style: normal;
+font-size: 24px;
+font-weight: bold;
+}
